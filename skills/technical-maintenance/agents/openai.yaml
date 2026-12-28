@@ -1,0 +1,4 @@
+interface:
+  display_name: "Technical Maintenance"
+  short_description: "Keep code, tests, data and live systems healthy"
+  default_prompt: "Use $technical-maintenance for the requested upkeep. Find what matters first, explain each cause, fix what you may, and return one short list with my choices on top."

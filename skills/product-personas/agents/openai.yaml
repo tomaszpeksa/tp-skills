@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Personas"
+  short_description: "Define target users and check that none is missing"
+  default_prompt: "Use $product-personas to define or redefine this product's personas. Show who they cover, what is a guess and what I need to decide."

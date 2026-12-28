@@ -1,0 +1,20 @@
+{
+  "name": "tp-skills",
+  "interface": {
+    "displayName": "TP Skills"
+  },
+  "plugins": [
+    {
+      "name": "tp-skills",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

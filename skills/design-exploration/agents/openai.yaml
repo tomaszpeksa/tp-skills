@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Exploration"
+  short_description: "Explore and refine visible design directions"
+  default_prompt: "Use $design-exploration for the requested scope and return reviewable artifacts and open choices."

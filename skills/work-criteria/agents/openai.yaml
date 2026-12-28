@@ -1,0 +1,4 @@
+interface:
+  display_name: "Work Criteria"
+  short_description: "Write the rules and acceptance criteria for a kind of work"
+  default_prompt: "Use $work-criteria for the requested scope and return reviewable artifacts and open choices."

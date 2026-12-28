@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reflect on Work"
+  short_description: "Turn work evidence into improvement proposals"
+  default_prompt: "Use $reflect-work for the requested scope and return reviewable artifacts and open choices."

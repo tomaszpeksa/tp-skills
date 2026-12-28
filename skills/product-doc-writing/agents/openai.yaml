@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Documentation"
+  short_description: "Write scoped docs from accepted product choices"
+  default_prompt: "Use $product-doc-writing for the requested scope and return reviewable artifacts and open choices."

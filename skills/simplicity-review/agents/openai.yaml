@@ -1,0 +1,4 @@
+interface:
+  display_name: "Simplicity Review"
+  short_description: "Review needless additions, reuse and library usage"
+  default_prompt: "Use $simplicity-review for the requested design or implementation scope. Return supported findings or no findings."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Work Delivery"
+  short_description: "Plan, run and resume work in stages, through release"
+  default_prompt: "Use $work-delivery for the requested scope and deliver what the approval covers."

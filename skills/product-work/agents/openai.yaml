@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Work"
+  short_description: "Do any product work well, conceptual or engineering"
+  default_prompt: "Use $product-work for the requested product work. Take it as far as the request goes, then report the result, its proof and what you decided."

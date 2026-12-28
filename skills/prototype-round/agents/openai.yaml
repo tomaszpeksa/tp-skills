@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prototype Round"
+  short_description: "Build a clickable local product experience"
+  default_prompt: "Use $prototype-round for the requested scope and return reviewable artifacts and open choices."

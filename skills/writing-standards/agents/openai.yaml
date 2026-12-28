@@ -1,0 +1,4 @@
+interface:
+  display_name: "Writing Standards"
+  short_description: "Write standards with clear expectations, value and rationale"
+  default_prompt: "Use $writing-standards to draft or edit the requested standards, guidelines or rules from supplied sources and return the text with consequential gaps."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Loop"
+  short_description: "Review documents, designs, code and products"
+  default_prompt: "Use $review-loop for the requested scope. Return findings, how each one ended and what was not checked."

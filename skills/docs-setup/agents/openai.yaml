@@ -1,0 +1,4 @@
+interface:
+  display_name: "Documentation Setup"
+  short_description: "Map readers, topics and document ownership"
+  default_prompt: "Use $docs-setup for the requested scope and return reviewable artifacts and open choices."

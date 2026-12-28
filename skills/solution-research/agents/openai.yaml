@@ -1,0 +1,4 @@
+interface:
+  display_name: "Solution Research"
+  short_description: "Explore different solutions and recommend one"
+  default_prompt: "Use $solution-research for this problem. Agree on a sharp problem statement with me first, then explore and compare really different ideas and recommend one."

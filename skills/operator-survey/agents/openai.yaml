@@ -1,0 +1,4 @@
+interface:
+  display_name: "Operator Survey"
+  short_description: "Prepare researched questions for the operator"
+  default_prompt: "Use $operator-survey to prepare a researched survey for the operator to answer."

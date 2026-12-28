@@ -1,0 +1,4 @@
+interface:
+  display_name: "Experience Review"
+  short_description: "Inspect prototypes, compare UX choices, walk personas"
+  default_prompt: "Use $experience-review for the requested scope and return reviewable artifacts and open choices."

@@ -1,0 +1,14 @@
+{
+  "name": "tp-skills",
+  "description": "Skills that take product work from a rough idea to a proven release, with the decisions left to you",
+  "license": "MIT",
+  "private": true,
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  }
+}

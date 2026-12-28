@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sharpen Intent"
+  short_description: "Work out what you mean, on one exact page"
+  default_prompt: "Use $sharpen-intent to help me work out what I want, round by round, on one exact page."
