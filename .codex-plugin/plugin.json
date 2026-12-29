@@ -1,6 +1,6 @@
 {
   "name": "tp-skills",
-  "description": "Skills that take product work from a rough idea to a proven release, with the decisions left to you",
+  "description": "Take product work from a rough idea to a proven release. Agents plan, build and review; you make the product decisions.",
   "author": {
     "name": "Tomasz Pęksa",
     "url": "https://github.com/tomaszpeksa"
@@ -8,5 +8,12 @@
   "homepage": "https://github.com/tomaszpeksa/tp-skills",
   "repository": "https://github.com/tomaszpeksa/tp-skills",
   "license": "MIT",
-  "skills": "./skills/"
+  "keywords": ["product", "design", "planning", "implementation", "delivery", "code-review", "personas"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Tomasz Pęksa's Skills",
+    "shortDescription": "From a rough idea to a proven release",
+    "developerName": "Tomasz Pęksa",
+    "category": "Developer Tools"
+  }
 }
