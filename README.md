@@ -96,4 +96,4 @@ The skills call you **the operator**: the person the agents work for, who owns t
 
 ## License
 
-[MIT](LICENSE). If you build on these skills, please mention Tomasz Peksa and link to this repository.
+[MIT](LICENSE). If you build on these skills, please mention Tomasz Pęksa and link to this repository.
