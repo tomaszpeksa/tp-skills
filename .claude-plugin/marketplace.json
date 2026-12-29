@@ -1,6 +1,6 @@
 {
   "name": "tp-skills",
   "description": "Skills that take product work from a rough idea to a proven release, with the decisions left to you",
-  "owner": { "name": "Tomasz Peksa" },
+  "owner": { "name": "Tomasz Pęksa" },
   "plugins": [{ "name": "tp-skills", "source": "./", "description": "Skills that take product work from a rough idea to a proven release, with the decisions left to you" }]
 }
